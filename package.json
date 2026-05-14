@@ -1,0 +1,20 @@
+{
+  "name": "gsheets-mcp",
+  "version": "1.0.0",
+  "description": "MCP server wrapping the Google Sheets API with per-user OAuth.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^7.10.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "express": "^4.21.0",
+    "googleapis": "^144.0.0",
+    "zod": "^3.23.0"
+  }
+}

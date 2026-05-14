@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+token.json
+*-service-account.json
+client_secret*.json
+.DS_Store
+*.log
+dist/
+build/
+cloudshell-deploy.sh
